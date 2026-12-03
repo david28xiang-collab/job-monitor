@@ -1,5 +1,6 @@
 company,job_id,title,location,url
 Point72,8929646002,2026 Boston Career Forum - 2029 Graduate Opportunities ,Japan,https://boards.greenhouse.io/point72/jobs/8929646002?gh_jid=8929646002
+Point72,8959709002,2027 Asia Economist (NUS Event),Singapore,https://boards.greenhouse.io/point72/jobs/8959709002?gh_jid=8959709002
 Point72,8956744002,"Academy Recruiter, EMEA",United Kingdom,https://boards.greenhouse.io/point72/jobs/8956744002?gh_jid=8956744002
 Point72,8250290002,Academy Senior Recruiter,"New York, NY",https://boards.greenhouse.io/point72/jobs/8250290002?gh_jid=8250290002
 Point72,8557639002,Access and Identity Management - Junior Business Analyst,India,https://boards.greenhouse.io/point72/jobs/8557639002?gh_jid=8557639002
@@ -13,7 +14,6 @@ Point72,8905015002,"Associate, Investment Professional Development ",Hong Kong,h
 Point72,8660807002,AV Support Specialist,"Hong Kong, Japan, Singapore, Central, Singapore",https://boards.greenhouse.io/point72/jobs/8660807002?gh_jid=8660807002
 Point72,8760806002,Back Office Operations Senior Associate,"Bengaluru, India",https://boards.greenhouse.io/point72/jobs/8760806002?gh_jid=8760806002
 Point72,8545515002,Canvas Fundamental Researcher,Singapore,https://boards.greenhouse.io/point72/jobs/8545515002?gh_jid=8545515002
-Point72,8958137002,"Canvas Fundamental Researcher, Singapore",Singapore,https://boards.greenhouse.io/point72/jobs/8958137002?gh_jid=8958137002
 Point72,8402417002,Central Funding Application Delivery Manager,"New York, NY",https://boards.greenhouse.io/point72/jobs/8402417002?gh_jid=8402417002
 Point72,8729687002,Cloud Computing Engineer,"Bengaluru, India ",https://boards.greenhouse.io/point72/jobs/8729687002?gh_jid=8729687002
 Point72,8729686002,Cloud Engineer,"Bengaluru, India ",https://boards.greenhouse.io/point72/jobs/8729686002?gh_jid=8729686002
@@ -29,13 +29,13 @@ Point72,7046005002,Cubist Portfolio Manager,New York,https://boards.greenhouse.i
 Point72,7045941002,Cubist Portfolio Manager,"Dubai, Paris, Hong Kong, London, Sydney",https://boards.greenhouse.io/point72/jobs/7045941002?gh_jid=7045941002
 Point72,7045996002,Cubist Portfolio Manager,Singapore,https://boards.greenhouse.io/point72/jobs/7045996002?gh_jid=7045996002
 Point72,7666631002,Cubist Quantitative Researcher,Hong Kong,https://boards.greenhouse.io/point72/jobs/7666631002?gh_jid=7666631002
-Point72,7045987002,Cubist Quantitative Researcher,"Chicago, New York, Seattle ",https://boards.greenhouse.io/point72/jobs/7045987002?gh_jid=7045987002
 Point72,7318005002,Cubist Quantitative Researcher,New York,https://boards.greenhouse.io/point72/jobs/7318005002?gh_jid=7318005002
 Point72,7045980002,Cubist Quantitative Researcher,Singapore,https://boards.greenhouse.io/point72/jobs/7045980002?gh_jid=7045980002
-Point72,7045936002,Cubist Quantitative Researcher,"Dubai, London, Paris, Hong Kong, Sydney, Toronto, Tokyo",https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002
 Point72,7318012002,Cubist Quantitative Researcher,"Dubai, London, Paris, Hong Kong, Sydney, Toronto",https://boards.greenhouse.io/point72/jobs/7318012002?gh_jid=7318012002
-Point72,7045995002,Cubist Senior Data Scientist,Singapore,https://boards.greenhouse.io/point72/jobs/7045995002?gh_jid=7045995002
+Point72,7045987002,Cubist Quantitative Researcher,"Chicago, New York, Seattle ",https://boards.greenhouse.io/point72/jobs/7045987002?gh_jid=7045987002
+Point72,7045936002,Cubist Quantitative Researcher,"Dubai, London, Paris, Hong Kong, Sydney, Toronto, Tokyo",https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002
 Point72,7045979002,Cubist Senior Data Scientist,New York,https://boards.greenhouse.io/point72/jobs/7045979002?gh_jid=7045979002
+Point72,7045995002,Cubist Senior Data Scientist,Singapore,https://boards.greenhouse.io/point72/jobs/7045995002?gh_jid=7045995002
 Point72,7829230002,Data Engineer,New York,https://boards.greenhouse.io/point72/jobs/7829230002?gh_jid=7829230002
 Point72,8701705002,"Data Engineer, Knowledge Graph   ","New York, NY",https://boards.greenhouse.io/point72/jobs/8701705002?gh_jid=8701705002
 Point72,8163904002,"Data Engineer, Market Intelligence ",Warsaw,https://boards.greenhouse.io/point72/jobs/8163904002?gh_jid=8163904002
@@ -111,10 +111,10 @@ Point72,8946758002,"Quantitative Analyst, PCAT",Hong Kong,https://boards.greenho
 Point72,8917054002,"Quantitative Analyst, Private Credit","New York, NY",https://boards.greenhouse.io/point72/jobs/8917054002?gh_jid=8917054002
 Point72,7297622002,Quantitative Analyst / Software Developer,New York,https://boards.greenhouse.io/point72/jobs/7297622002?gh_jid=7297622002
 Point72,8745810002,"Quantitative Analyst, Structured Products Investment Team","New York, NY",https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002
+Point72,8870206002,Quantitative Developer,Hong Kong,https://boards.greenhouse.io/point72/jobs/8870206002?gh_jid=8870206002
 Point72,8870196002,Quantitative Developer,Hong Kong,https://boards.greenhouse.io/point72/jobs/8870196002?gh_jid=8870196002
 Point72,7297511002,Quantitative Developer,Chicago,https://boards.greenhouse.io/point72/jobs/7297511002?gh_jid=7297511002
 Point72,8875666002,Quantitative Developer,United Kingdom,https://boards.greenhouse.io/point72/jobs/8875666002?gh_jid=8875666002
-Point72,8870206002,Quantitative Developer,Hong Kong,https://boards.greenhouse.io/point72/jobs/8870206002?gh_jid=8870206002
 Point72,7297653002,Quantitative Developer - CIO Office,New York,https://boards.greenhouse.io/point72/jobs/7297653002?gh_jid=7297653002
 Point72,8929684002,"Quantitative Developer, Risk Technology","Bengaluru, India ",https://boards.greenhouse.io/point72/jobs/8929684002?gh_jid=8929684002
 Point72,7046014002,Quantitative Finance Researcher,Taiwan,https://boards.greenhouse.io/point72/jobs/7046014002?gh_jid=7046014002
@@ -124,9 +124,9 @@ Point72,7297513002,Quantitative Researcher - Machine Learning ,New York,https://
 Point72,7297612002,Quantitative Researcher - Macro,New York,https://boards.greenhouse.io/point72/jobs/7297612002?gh_jid=7297612002
 Point72,7297625002,Quantitative Researcher - Systematic Credit,"Chicago, New York",https://boards.greenhouse.io/point72/jobs/7297625002?gh_jid=7297625002
 Point72,7297643002,"Quantitative Researcher, Trading Research ",New York,https://boards.greenhouse.io/point72/jobs/7297643002?gh_jid=7297643002
-Point72,8032153002,Quantitative Software Developer,New York,https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002
 Point72,7825863002,Quantitative Software Developer,New York,https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002
 Point72,8604288002,Quantitative Software Developer,Taiwan,https://boards.greenhouse.io/point72/jobs/8604288002?gh_jid=8604288002
+Point72,8032153002,Quantitative Software Developer,New York,https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002
 Point72,8408288002,"Quant Library Developer, Macro Technology",New York; London,https://boards.greenhouse.io/point72/jobs/8408288002?gh_jid=8408288002
 Point72,8782787002,"Quant Library Developer, Macro Technology",United States,https://boards.greenhouse.io/point72/jobs/8782787002?gh_jid=8782787002
 Point72,8004302002,"Quant Researcher, Power Dispatch Modeling",Stamford/New York,https://boards.greenhouse.io/point72/jobs/8004302002?gh_jid=8004302002
@@ -166,6 +166,7 @@ Point72,8363166002,"Software Engineer, Trading And Compliance Technology",Warsaw
 Point72,8576953002,"Software Engineer, Treasury Technology","Bengaluru, India ",https://boards.greenhouse.io/point72/jobs/8576953002?gh_jid=8576953002
 Point72,8576952002,Storage Support Engineer,"New York, NY ",https://boards.greenhouse.io/point72/jobs/8576952002?gh_jid=8576952002
 Point72,8842769002,"Surveillance Associate, Japanese Language Position","Stamford, CT",https://boards.greenhouse.io/point72/jobs/8842769002?gh_jid=8842769002
+Point72,8932971002,"System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune",India,https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002
 Point72,8099477002,"System Engineer, Linux Technology","Bengaluru, India",https://boards.greenhouse.io/point72/jobs/8099477002?gh_jid=8099477002
 Point72,8872002002,"Systems Analyst, Workday Payroll",United States,https://boards.greenhouse.io/point72/jobs/8872002002?gh_jid=8872002002
 Point72,8621331002,"Systems Analyst, Workday Payroll Analyst ","Bengaluru, India ",https://boards.greenhouse.io/point72/jobs/8621331002?gh_jid=8621331002
