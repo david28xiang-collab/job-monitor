@@ -1,13 +1,13 @@
 company,job_id,title,location,department,business_unit,work_option,url,pid
-Millennium,REQ-32428,Quantitative Researcher,"New York, New York, United States of America",Execution Services,Quantitative Research & Development,onsite,https://career.mlp.com/careers/job/755960456965,755960456965
 Millennium,REQ-32433,Software Engineer - Commodities Algo,"New York, New York, United States of America",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755960509338,755960509338
+Millennium,REQ-32428,Quantitative Researcher,"New York, New York, United States of America",Execution Services,Quantitative Research & Development,onsite,https://career.mlp.com/careers/job/755960456965,755960456965
 Millennium,REQ-32344,"Business Manager, Equities","New York, New York, United States of America",Trading,Equities,onsite,https://career.mlp.com/careers/job/755960389922,755960389922
 Millennium,REQ-32310,"AI Engineer, Technology Infrastructure","San Francisco, California, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755960293889,755960293889
 Millennium,REQ-32264,Legal Associate (Paralegal),"New York, New York, United States of America",Legal,Legal,onsite,https://career.mlp.com/careers/job/755960217175,755960217175
 Millennium,REQ-32198,Quantitative Researcher,"New York, New York, United States of America",Risk Management,Risk Management,onsite,https://career.mlp.com/careers/job/755960134858,755960134858
+Millennium,REQ-32181,Senior Compliance Officer,"Old Greenwich, Connecticut, United States of America",Compliance,Compliance Advisory,onsite,https://career.mlp.com/careers/job/755960114323,755960114323
 Millennium,REQ-32189,Workplace Project Manager - Power & Data Infrastructure,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755960118045,755960118045
 Millennium,REQ-32183,Business Development Analyst,"New York, New York, United States of America",Trading,Business & Strategic Development,onsite,https://career.mlp.com/careers/job/755960134845,755960134845
-Millennium,REQ-32181,Senior Compliance Officer,"Old Greenwich, Connecticut, United States of America",Compliance,Compliance Advisory,onsite,https://career.mlp.com/careers/job/755960114323,755960114323
 Millennium,REQ-32170,Equities Data Platform Engineer,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755960099483,755960099483
 Millennium,REQ-32171,Equities Cloud and AI Platform Engineer,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755960099548,755960099548
 Millennium,REQ-32138,AI Product Manager,"New York, New York, United States of America",Information Technology,IT - Artificial Intelligence,onsite,https://career.mlp.com/careers/job/755960041627,755960041627
@@ -17,8 +17,8 @@ Millennium,REQ-32096,Talent Acquisition Coordinator,"New York, New York, United 
 Millennium,REQ-32063,Quant Researcher - Commodities,"New York, New York, United States of America",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959895377,755959895377
 Millennium,REQ-32057,Vulnerability Management Engineer,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959924877,755959924877
 Millennium,REQ-32039,Cloud Security Engineer,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959872604,755959872604
-Millennium,REQ-32040,Application Security Engineer,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959872609,755959872609
 Millennium,REQ-32043,Platform Engineer - Container Platform Engineering,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959880065,755959880065
+Millennium,REQ-32040,Application Security Engineer,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959872609,755959872609
 Millennium,REQ-31963,Risk Analyst,"New York, New York, United States of America",Risk Management,Risk Management,onsite,https://career.mlp.com/careers/job/755959763916,755959763916
 Millennium,REQ-31962,Quant Arb Risk Analyst,"New York, New York, United States of America",Risk Management,Equities Risk,onsite,https://career.mlp.com/careers/job/755959763994,755959763994
 Millennium,REQ-31959,Workspace Mac Engineer,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959764171,755959764171
@@ -31,7 +31,6 @@ Millennium,REQ-31929,Quantitative Developer,"New York, New York, United States o
 Millennium,REQ-31837,Quant Developer - Non-Linear Equity,"New York, New York, United States of America",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686227,755959686227
 Millennium,REQ-31853,Quantitative Developer - Equity Volatility Execution,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959686249,755959686249
 Millennium,REQ-31786,Strategic Data Management Lead,"New York, New York, United States of America",Operations & Middle Office,Content Operations,onsite,https://career.mlp.com/careers/job/755959617399,755959617399
-Millennium,REQ-31769,"Risk Manager, Fundamental Equities","New York, New York, United States of America",Risk Management,Equities Risk,onsite,https://career.mlp.com/careers/job/755959588383,755959588383
 Millennium,REQ-31774,Quantitative Researcher – Market Impact Modeling,"New York, New York, United States of America",Execution Services,Quantitative Research & Development,onsite,https://career.mlp.com/careers/job/755959591538,755959591538
 Millennium,REQ-31777,Oracle Fusion Lead,"New York, New York, United States of America",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959674919,755959674919
 Millennium,REQ-31701,Senior Forward Deployed Software Engineer - Equities Technology,"Miami, Florida, United States of America",Information Technology,Unknown,onsite,https://career.mlp.com/careers/job/755959468240,755959468240
@@ -51,10 +50,10 @@ Millennium,REQ-30309,Software Engineer - Digital Assets Trading,"New York, New Y
 Millennium,REQ-31204,Compliance Analyst,"New York, New York, United States of America",Compliance,Compliance Surveillance Program,onsite,https://career.mlp.com/careers/job/755958799896,755958799896
 Millennium,REQ-31174,Compliance Associate,"New York, New York, United States of America",Compliance,Compliance Advisory,onsite,https://career.mlp.com/careers/job/755958772828,755958772828
 Millennium,REQ-31112,People Business Partner,"New York, New York, United States of America",Human Resources,People Business Partners,onsite,https://career.mlp.com/careers/job/755958687152,755958687152
-Millennium,REQ-31115,Security Engineer – Network Detection & Defense,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958689238,755958689238
 Millennium,REQ-31121,Third-Party Risk Management 1,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958689251,755958689251
-Millennium,REQ-31125,DCM Operations Lead,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958691121,755958691121
 Millennium,REQ-30486,Market Connectivity Developer – External Onboarding,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755958016731,755958016731
+Millennium,REQ-31115,Security Engineer – Network Detection & Defense,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958689238,755958689238
+Millennium,REQ-31125,DCM Operations Lead,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958691121,755958691121
 Millennium,REQ-31066,WorldQuant Aligned Software Engineer,"New York, New York, United States of America",Information Technology,Unknown,onsite,https://career.mlp.com/careers/job/755958623825,755958623825
 Millennium,REQ-30816,Trade Floor Support Engineer,"Houston, Texas, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958538872,755958538872
 Millennium,REQ-30709,Executive Support Ops Lead,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755958200661,755958200661
@@ -62,8 +61,8 @@ Millennium,REQ-30350,Quantitative Researcher,"New York, New York, United States 
 Millennium,REQ-30291,Quantitative Researcher - Treasury,"New York, New York, United States of America",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755957819771,755957819771
 Millennium,REQ-30167,Senior Quantitative Developer,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755957773457,755957773457
 Millennium,REQ-30144,Compliance Analyst,"New York, New York, United States of America",Compliance,Regulatory Compliance,onsite,https://career.mlp.com/careers/job/755957593943,755957593943
-Millennium,REQ-30028,Senior Mortgage TBA Settlements & Allocations Specialist,"New York, New York, United States of America",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755957412914,755957412914
 Millennium,REQ-30030,Mortgage Trade Settlements Specialist,"New York, New York, United States of America",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755957412917,755957412917
+Millennium,REQ-30028,Senior Mortgage TBA Settlements & Allocations Specialist,"New York, New York, United States of America",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755957412914,755957412914
 Millennium,REQ-29920,End User Services Americas Manager,"New York, New York, United States of America",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755957279616,755957279616
 Millennium,REQ-29914,Product Manager - Equity Volatility,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755957274122,755957274122
 Millennium,REQ-29606,"Quantitative Developer, C++ I Low-Latency Systems","New York, New York, United States of America",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755956532578,755956532578
@@ -92,6 +91,8 @@ Millennium,REQ-28127,Quantitative Developer (C++) -  Central Liquidity Strategie
 Millennium,REQ-27165,Quantitative Developer,"New York, New York, United States of America",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755952876477,755952876477
 Millennium,REQ-25065,Compliance Officer,"New York, New York, United States of America",Compliance,Regulatory Compliance,onsite,https://career.mlp.com/careers/job/755942682382,755942682382
 Millennium,REQ-25457,"Quantitative Researcher, Systematic Macro","New York, New York, United States of America",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755943671775,755943671775
+Millennium,REQ-32575,Data Quality Engineer,"Tel Aviv, Israel",Compliance,Compliance Technology Innovation,onsite,https://career.mlp.com/careers/job/755960645852,755960645852
+Millennium,REQ-32572,Full-Stack AI Engineer,"Tel Aviv, Israel",Compliance,Compliance Technology Innovation,onsite,https://career.mlp.com/careers/job/755960645880,755960645880
 Millennium,REQ-32474,Talent Acquisition Operations Manager (Fixed-term employee),"London, United Kingdom",Human Resources,Talent Acquisition,onsite,https://career.mlp.com/careers/job/755960622869,755960622869
 Millennium,REQ-32462,"Equity Research Analyst, MENA Focused","Bangalore, Karnataka, India",Trading,Equities,onsite,https://career.mlp.com/careers/job/755960573779,755960573779
 Millennium,REQ-32450,Senior Business Analyst - Geneva Upgrades & Reconversions,"Bangalore, Karnataka, India",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755960557082,755960557082
@@ -115,8 +116,8 @@ Millennium,REQ-32127,Compliance Analyst,"London, United Kingdom",Compliance,Comp
 Millennium,REQ-32130,Receptionist,"Hong Kong, Hong Kong Island, Hong Kong",Corporate Services & Real Estate,Corporate Services,onsite,https://career.mlp.com/careers/job/755960022867,755960022867
 Millennium,REQ-32103,Equity Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996084,755959996084
 Millennium,REQ-32104,FX Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996092,755959996092
-Millennium,REQ-32105,Fixed Income Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996140,755959996140
 Millennium,REQ-32106,F&O Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996156,755959996156
+Millennium,REQ-32105,Fixed Income Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996140,755959996140
 Millennium,REQ-32108,Treasury Operations,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959996243,755959996243
 Millennium,REQ-32087,Data Operations Analyst - Systematic Trading,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959974932,755959974932
 Millennium,REQ-32090,Senior C++ Software Engineer – Order Management & Pre-Trade Risk Controls,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959978477,755959978477
@@ -126,33 +127,31 @@ Millennium,REQ-32068,Senior Security Engineer – Network Detection & Defense,"S
 Millennium,REQ-32069,Equities AI Product Manager,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959930408,755959930408
 Millennium,REQ-32071,Client Services Associate,"Singapore, Singapore",Capital Development & Investor Relations,Capital Development,onsite,https://career.mlp.com/careers/job/755959956212,755959956212
 Millennium,REQ-32047,Software Developer Engineer in Test,"Singapore, Singapore",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959874742,755959874742
-Millennium,REQ-32048,Quantitative Researcher – Portfolio Construction,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959881392,755959881392
 Millennium,REQ-32049,Quantitative Researcher – Alpha Research,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959881507,755959881507
 Millennium,REQ-32050,Quantitative Researcher – AI Algorithm Specialist (Model Experimentation & Optimization),"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959882894,755959882894
 Millennium,REQ-32051,Quantitative Researcher – AI Algorithm Specialist (Predictive Modeling & Analysis),"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959882974,755959882974
 Millennium,REQ-32052,Quantitative Researcher – Machine Learning Specialist,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959883036,755959883036
 Millennium,REQ-32053,Senior C++ Quantitative Developer,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959883183,755959883183
+Millennium,REQ-32048,Quantitative Researcher – Portfolio Construction,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959881392,755959881392
 Millennium,REQ-32054,AI Infrastructure Engineer – Training Framework Optimization,"Hong Kong, Hong Kong",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755959883184,755959883184
 Millennium,REQ-32019,Systematic Production Support Engineer,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959852394,755959852394
 Millennium,REQ-32025,Vulnerability Management Engineer,"London, United Kingdom",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959859540,755959859540
-Millennium,REQ-32011,Applied AI Engineer - Operations & Middle Office,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959842482,755959842482
 Millennium,REQ-32015,Talent Acquisition Analyst/Associate - Core Functions,"London, United Kingdom",Human Resources,Talent Acquisition,onsite,https://career.mlp.com/careers/job/755959856004,755959856004
+Millennium,REQ-32011,Applied AI Engineer - Operations & Middle Office,"Bangalore, Karnataka, India",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959842482,755959842482
 Millennium,REQ-31465,Software Developer - Java,"Singapore, Singapore",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959155626,755959155626
 Millennium,REQ-31936,Team Lead - Risk Technology (Structured Credit & VaR Platform),"Bangalore, Karnataka, India",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959734239,755959734239
 Millennium,REQ-31934,C++ Developer,"Geneva, Switzerland",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959734325,755959734325
+Millennium,REQ-31904,Software Engineer 2,"Bangalore, Karnataka, India",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724278,755959724278
 Millennium,REQ-31913,Senior Software Engineer – Trading Infrastructure,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959724379,755959724379
 Millennium,REQ-31914,Project Manager / Business Analyst - Commodities Technology,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724383,755959724383
 Millennium,REQ-31893,Global Mobility & Immigration Program Delivery Senior Manager,"London, United Kingdom",Human Resources,People Services,onsite,https://career.mlp.com/careers/job/755959718485,755959718485
-Millennium,REQ-31916,QA Engineer - Trading Systems & Test Automation,"Bangalore, Karnataka, India",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724388,755959724388
-Millennium,REQ-31904,Software Engineer 2,"Bangalore, Karnataka, India",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724278,755959724278
 Millennium,REQ-31917,Senior Commodities Software Developer,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724375,755959724375
 Millennium,REQ-31918,Execution Quant Analyst - Commodities,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724381,755959724381
 Millennium,REQ-31920,Software Engineer - Trading Algorithims,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959724387,755959724387
 Millennium,REQ-31815,Algorithmic Trading Control Engineer,"London, United Kingdom",Risk Management,Risk Management,onsite,https://career.mlp.com/careers/job/755959673781,755959673781
-Millennium,REQ-31833,C++ Developer,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686247,755959686247
-Millennium,REQ-31835,Quantitative Developer - Java,"Tel Aviv, Israel",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686262,755959686262
-Millennium,REQ-31836,Quantitative Researcher - Commodities,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686263,755959686263
 Millennium,REQ-31866,Trading Application Support Analyst - Equities Volatility,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959686273,755959686273
+Millennium,REQ-31833,C++ Developer,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686247,755959686247
+Millennium,REQ-31836,Quantitative Researcher - Commodities,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959686263,755959686263
 Millennium,REQ-31452,Full Stack Engineer – Java,"Singapore, Singapore",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959155612,755959155612
 Millennium,REQ-29663,End User Support Engineer,"Singapore, Singapore",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755956682846,755956682846
 Millennium,REQ-31760,Network Engineer,"Hong Kong, Hong Kong",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959574308,755959574308
@@ -168,12 +167,13 @@ Millennium,REQ-31646,Business Analyst,"Bangalore, Karnataka, India",Information 
 Millennium,REQ-31614,Software Engineer - Systematic Data Platform,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959311955,755959311955
 Millennium,REQ-31618,Quantitative Developer - Central Liquidity Strategies,"Hong Kong, Hong Kong",Execution Services,Quantitative Research & Development,onsite,https://career.mlp.com/careers/job/755959321326,755959321326
 Millennium,REQ-31623,Low Latency Network Engineer,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959327146,755959327146
+Millennium,REQ-31620,Software Engineer - Java,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755959324202,755959324202
 Millennium,REQ-31597,Quantitative Equity Risk Analyst,"Tokyo, Tokyo, Japan",Risk Management,Equities Risk,onsite,https://career.mlp.com/careers/job/755959297894,755959297894
 Millennium,REQ-31602,Payroll Specialist,"London, United Kingdom",Human Resources,People Services,onsite,https://career.mlp.com/careers/job/755959300564,755959300564
 Millennium,REQ-31607,Operations  - Listed Derivatives,"London, United Kingdom",Operations & Middle Office,Core Operations,onsite,https://career.mlp.com/careers/job/755959304484,755959304484
+Millennium,REQ-31584,Production Support Engineer,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959286638,755959286638
 Millennium,REQ-31583,AI Analyst,"Hong Kong, Hong Kong",Trading,Equities,onsite,https://career.mlp.com/careers/job/755959285873,755959285873
 Millennium,REQ-31595,Quant Developer - Equity Derivatives,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959294924,755959294924
-Millennium,REQ-31584,Production Support Engineer,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755959286638,755959286638
 Millennium,REQ-31578,Investment AI Advisory,"London, United Kingdom",Trading,Equities,onsite,https://career.mlp.com/careers/job/755959278461,755959278461
 Millennium,REQ-31577,People Development and Engagement Manager (L&D),"Bangalore, Karnataka, India",Human Resources,People & Culture Strategy,onsite,https://career.mlp.com/careers/job/755959278496,755959278496
 Millennium,REQ-31563,Infrastructure Technology Relationship Manager,"London, United Kingdom",Information Technology,IT Infrastructure,onsite,https://career.mlp.com/careers/job/755959250163,755959250163
@@ -212,8 +212,8 @@ Millennium,REQ-30753,Systematic Production Support Engineer,"Singapore, Singapor
 Millennium,REQ-30715,Data Analyst,"Hong Kong, Hong Kong",Trading,Equities,onsite,https://career.mlp.com/careers/job/755958190805,755958190805
 Millennium,REQ-30716,AI Engineer,"Hong Kong, Hong Kong",Trading,Equities,onsite,https://career.mlp.com/careers/job/755958192608,755958192608
 Millennium,REQ-30669,Software Engineer,"London, United Kingdom",Information Technology,FIC & Risk Technology,onsite,https://career.mlp.com/careers/job/755958142512,755958142512
-Millennium,REQ-30532,Senior Quantitative Developer (C++) - Execution Technology,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755958070605,755958070605
 Millennium,REQ-30523,Quantitative Developer - Equity Volatility Execution,"Hong Kong, Hong Kong",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755958065522,755958065522
+Millennium,REQ-30532,Senior Quantitative Developer (C++) - Execution Technology,"London, United Kingdom",Information Technology,Equity IT,onsite,https://career.mlp.com/careers/job/755958070605,755958070605
 Millennium,REQ-30505,AI Data Scientist,"Hong Kong, Hong Kong",Trading,Equities,onsite,https://career.mlp.com/careers/job/755958044949,755958044949
 Millennium,REQ-30456,"Senior Quantitative Engineer, Systematic Cross Commodity","London, United Kingdom",Trading,Quant Strategies,onsite,https://career.mlp.com/careers/job/755957963360,755957963360
 Millennium,REQ-30424,Senior Relationship Manager,"Hong Kong, Hong Kong",Trading,Strategic Business Services,onsite,https://career.mlp.com/careers/job/755957924406,755957924406
